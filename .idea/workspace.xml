@@ -6,21 +6,11 @@
   <component name="ChangeListManager">
     <list default="true" id="6efda9ca-f5d5-4850-96b0-e2862bc62994" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_01_Les_basiques/_2_Corrections/COR_01_a_ChercherLeMax.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_01_Les_basiques/_2_Corrections/COR_01_b_TrouverValeurPremier.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_01_Les_basiques/_2_Corrections/COR_01_c_TrouverValeurDernier.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_01_Les_basiques/_2_Corrections/COR_01_d_NombreOccurrences.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_01_Les_basiques/_2_Corrections/COR_01_e_MoyennePonderee.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_02_Les_classiques/_2_Corrections/COR_02_a_RechercheDichotomique.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_02_Les_classiques/_2_Corrections/COR_02_b_TriParSelection.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_03_Manipulation_dans_une_liste/_2_Corrections/COR_03_a_SupprimerDoublons.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_03_Manipulation_dans_une_liste/_2_Corrections/COR_03_b_InverserListe.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_03_Manipulation_dans_une_liste/_2_Corrections/COR_03_c_ZeroGaucheUnDroit.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_04_Autres/_2_Correction/COR_04-a-MapDesOccurrences.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_04_Autres/_2_Correction/COR_04-b-AlgoGlouton_RenduMonnaie.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_04_Autres/_2_Correction/COR_04_c_ChiffrerCesar.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_04_Autres/_2_Correction/COR_04_d_EstPalindrome.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_04_Autres/_2_Correction/COR_04_e_TrouverGene.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_01_Les_basiques/_1_Sujets/SUJ_01_a_ChercherLeMax.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/_01_Les_basiques/_1_Sujets/SUJ_01_a_ChercherLeMax.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_01_Les_basiques/_1_Sujets/SUJ_01_b_TrouverValeurPremier.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/_01_Les_basiques/_1_Sujets/SUJ_01_b_TrouverValeurPremier.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_01_Les_basiques/_1_Sujets/SUJ_01_c_TrouverValeurDernier.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/_01_Les_basiques/_1_Sujets/SUJ_01_c_TrouverValeurDernier.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_01_Les_basiques/_1_Sujets/SUJ_01_d_NombreOccurrences.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/_01_Les_basiques/_1_Sujets/SUJ_01_d_NombreOccurrences.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/_01_Les_basiques/_1_Sujets/SUJ_01_e_MoyennePonderee.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/_01_Les_basiques/_1_Sujets/SUJ_01_e_MoyennePonderee.kt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,8 +38,8 @@
 }</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/ljules/exoKotAlgo&quot;,
-    &quot;accountId&quot;: &quot;e77b55a9-c491-4ad3-a0ae-1756b65051a2&quot;
+    &quot;url&quot;: &quot;https://github.com/ljules/exoKotAlgoSansCor&quot;,
+    &quot;accountId&quot;: &quot;7711d5e5-bb0f-4fa7-a8f3-a53190021015&quot;
   }
 }</component>
   <component name="MarkdownSettingsMigration">
@@ -78,7 +68,8 @@
     "Kotlin.SUJ_01_a_ChercherLeMaxKt.executor": "Run",
     "Kotlin.SUJ_01_b_TrouverValeurPremierKt.executor": "Run",
     "Kotlin.SUJ_01_c_TrouverValeurDernierKt.executor": "Run",
-    "Kotlin.SUJ_01_d_NombreOccurrencesKt.executor": "Run",
+    "Kotlin.SUJ_01_d_NombreOccurrencesKt.executor": "Debug",
+    "Kotlin.SUJ_01_e_MoyennePondereeKt.executor": "Debug",
     "Kotlin.SUJ_04_e_TrouverGeneKt.executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -86,6 +77,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "WebServerToolWindowFactoryState": "false",
     "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/HOME/ljules/Documents/01-TRAVAIL/02-ACTIVITES/60-SIO/01-DEV/02-Kotlin/07-EntrainementAlgo/algo-SANS_CORRECTION",
     "node.js.detected.package.eslint": "true",
@@ -98,6 +90,7 @@
     "project.structure.side.proportion": "0.0",
     "run.code.analysis.last.selected.profile": "pProject Default",
     "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
+    "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -113,7 +106,7 @@
       <recent name="D:\HOME\ljules\Documents\01-TRAVAIL\02-ACTIVITES\60-SIO\01-DEV\02-Kotlin\07-EntrainementAlgo\algo\src\main\kotlin\_04_Autres\_1_Sujets" />
     </key>
   </component>
-  <component name="RunManager" selected="Kotlin.SUJ_01_a_ChercherLeMaxKt">
+  <component name="RunManager" selected="Kotlin.SUJ_01_e_MoyennePondereeKt">
     <configuration name="SUJ_01_a_ChercherLeMaxKt" type="JetRunConfigurationType" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="_01_Les_basiques._1_Sujets.SUJ_01_a_ChercherLeMaxKt" />
       <module name="algo" />
@@ -300,6 +293,8 @@
       <workItem from="1758290395708" duration="34289000" />
       <workItem from="1758446925673" duration="25000" />
       <workItem from="1758447048072" duration="416000" />
+      <workItem from="1759127729059" duration="21000" />
+      <workItem from="1759127771383" duration="10390000" />
     </task>
     <servers />
   </component>

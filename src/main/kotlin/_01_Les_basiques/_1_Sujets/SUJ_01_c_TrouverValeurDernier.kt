@@ -19,6 +19,10 @@ import _10_Demos_et_tests.testerEnLot
  */
 fun findLastValue(value: Number, list: List<Number>): Int {
     var iVal = -1
+    for ( i in list.indices)
+        if(list.lastIndexOf(value) == i)
+            return i
+
     // A COMPLETER ICI
     return iVal
 }
